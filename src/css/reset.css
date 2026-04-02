@@ -1,0 +1,5 @@
+*{
+margin: 0; /* espacamento externo */
+padding: 0; /* espacamento interno */
+box-sizing: border-box; /* inclui o padding e a borda dentro do tamanho total do elemento */
+}
